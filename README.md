@@ -1,9 +1,7 @@
 # Olá 👋, sou Lucas Ramos Miranda
 
-🖥️ Suporte Técnico Jr | Infraestrutura, Redes e Linux
-
+📊 Engenharia de Dados
 🎓 Graduado em Análise e Desenvolvimento de Sistemas
-
 📍 Belo Horizonte – BR
 
 ---
@@ -18,61 +16,43 @@
 
 ---
 
-## 🧠 O que faço
-
-Venho construindo base técnica em infraestrutura, com foco em:
-
-- Diagnóstico e resolução de problemas de hardware e sistema
-- Redes de computadores (TCP/IP, endereçamento, troubleshooting)
-- Administração básica de Linux
-- Boas práticas de atendimento e gestão de incidentes (ITIL)
+## 🧠 Foco
+Construo e estudo soluções para coletar, transformar e entregar dados de
+forma confiável: pipelines ETL/ELT, modelagem de dados e consultas SQL.
 
 ---
 
 ## 🛠️ Stack Técnica
 
-**Sistemas Operacionais**
-- Linux
-- Windows
+**Linguagens e consulta**
+- SQL
+- Python (em estudo)
 
-**Redes — Conectividade**
-- TCP/IP
-- Endereçamento IPv4
-- DNS
-- DHCP
+**Dados**
+- Modelagem de dados
+- Pipelines ETL/ELT (em estudo)
 
-**Redes — Infraestrutura Física**
-- Wi-Fi
-- Cabeamento estruturado
-- Mapeamento de impressoras
-- Troubleshooting de rede
-
-**Hardware**
-- Montagem e manutenção
-- Diagnóstico de falhas
-
-**Banco de Dados**
-- SQL (consultas e manipulação básica)
-
-**Processos**
-- ITIL (Gestão de Incidentes, Problemas e Mudanças)
-
-**Ferramentas**
+**Ambiente e ferramentas**
+- Linux e terminal / Shell
 - Git
-- Terminal / Shell
+---
+
+## 📚 Estudando
+- Python para dados
+- Modelagem dimensional
+- Orquestração e boas práticas de engenharia de dados
 
 ---
 
-### 🔐 Estudando também
-
-Em paralelo, estudo Cybersecurity (Blue Team/SOC) por conta própria, ainda não é meu foco imediato, mas reforça o que já aprendo em redes e sistemas.
-
+## 📂 Projetos
+Em construção.
 
 ---
 
 ## 🚀 Filosofia
-
->  Prefiro entender a causa raiz de um problema antes de sair aplicando solução. Isso vale tanto pra um chamado técnico simples quanto pra algo mais complexo de rede.
+Prefiro entender a causa raiz antes de aplicar uma solução. Em dados, isso
+significa rastrear de onde o dado vem, o que mudou e por que o resultado
+difere do esperado.
 
 ---
 
